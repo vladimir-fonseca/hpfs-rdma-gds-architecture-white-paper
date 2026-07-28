@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite this publication using the metadata below."
+title: "High Performance Parallel File Systems: RDMA and GPUDirect Storage"
+type: report
+authors:
+  - family-names: "Fonseca"
+    given-names: "Vladimir"
+version: "1.0"
+date-released: "2026-07-27"
+repository-code: "https://github.com/vladimir-fonseca/hpfs-rdma-gds-architecture-white-paper"
+abstract: >-
+  An independent, vendor-neutral technical architecture publication on the
+  strategic justification, architecture, risk mitigation, qualification, and
+  production adoption of RDMA and NVIDIA GPUDirect Storage for High
+  Performance Parallel File Systems in AI and HPC infrastructure.
+keywords:
+  - High Performance Parallel File System
+  - HPFS
+  - RDMA
+  - RoCEv2
+  - GPUDirect Storage
+  - GDS
+  - cuFile
+  - GPU infrastructure
+  - AI infrastructure
+  - HPC
+  - storage architecture
+  - checkpointing
+license: "Proprietary - see LICENSE"

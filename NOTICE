@@ -1,0 +1,48 @@
+# NOTICE
+
+## High Performance Parallel File Systems: RDMA and GPUDirect Storage
+
+Copyright © 2026 Vladimir Fonseca. All rights reserved.
+
+This repository contains an independently authored technical architecture
+publication.
+
+The publication is based on publicly available information, independent
+analysis, and the author's professional experience. It is not sponsored,
+commissioned, reviewed, approved, certified, or endorsed by NVIDIA Corporation,
+the InfiniBand Trade Association, IEEE, PCI-SIG, any storage or networking
+vendor, any standards body, or any current or former employer.
+
+References to third-party companies, products, platforms, architectures,
+standards, specifications, protocols, interfaces, and technologies are included
+solely for factual identification, technical discussion, interoperability
+analysis, comparison, education, and commentary.
+
+NVIDIA, CUDA, GPUDirect Storage, cuFile, and related names or technologies are
+referenced solely in that technical context. RDMA, RoCEv2, Ethernet, PCI
+Express, and other standards, protocols, interfaces, and technology names are
+likewise referenced solely for technical identification and discussion.
+
+All trademarks, service marks, trade names, logos, product names, standards,
+specifications, copyrighted documentation, patents, and other third-party
+intellectual property remain the property of their respective owners.
+
+Nothing in this publication or repository grants any ownership interest,
+license, patent right, trademark right, copyright license, endorsement,
+certification, or affiliation under the rights of NVIDIA Corporation, the
+InfiniBand Trade Association, IEEE, PCI-SIG, any storage or networking vendor,
+or any other third party.
+
+Unless expressly identified otherwise, the original prose, diagrams, figures,
+illustrations, tables, organization, and presentation of this publication were
+created by Vladimir Fonseca.
+
+No third-party logos, copied vendor diagrams, branded artwork, confidential
+information, partner-only material, or non-public specifications are
+intentionally included.
+
+The appearance of a vendor, product, standard, protocol, or technology in the
+publication does not indicate participation in, approval of, or responsibility
+for the publication.
+
+See the `LICENSE` file for permitted uses and restrictions.
